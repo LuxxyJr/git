@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
+  <title id="title">Project orbit carousel</title>
+  <desc id="desc">Four luminous project panels orbit through a dark digital gallery: ocean, medical imaging, multimodal retina, and biomechanics.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#11101c"/><stop offset="1" stop-color="#070910"/></linearGradient>
+    <linearGradient id="sea"><stop stop-color="#54ead3"/><stop offset="1" stop-color="#418dff"/></linearGradient>
+    <linearGradient id="rose"><stop stop-color="#ff6fba"/><stop offset="1" stop-color="#a27bff"/></linearGradient>
+    <linearGradient id="gold"><stop stop-color="#ffe28a"/><stop offset="1" stop-color="#ff8c70"/></linearGradient>
+    <radialGradient id="mist"><stop stop-color="#423568" stop-opacity=".55"/><stop offset="1" stop-color="#090a12" stop-opacity="0"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dce5ff" opacity=".22"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="378" rx="24"/></clipPath>
+  </defs>
+  <rect width="1000" height="380" rx="24" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <ellipse cx="500" cy="190" rx="520" ry="280" fill="url(#mist)" filter="url(#glow)"/>
+    <rect width="1000" height="380" fill="url(#dots)"/>
+    <path d="M-20 298 C180 235 280 360 485 294 S790 225 1030 300" fill="none" stroke="#8a83d9" stroke-opacity=".22" stroke-width="1"/>
+    <g id="cards">
+      <g transform="translate(92 72)">
+        <rect width="816" height="236" rx="18" fill="#101522" stroke="#70e9df" stroke-opacity=".55"/>
+        <circle cx="694" cy="96" r="77" fill="#4fdccf" opacity=".13" filter="url(#glow)"/>
+        <path d="M530 135q45-35 90 0t90 0t90 0M530 160q45-35 90 0t90 0t90 0M530 185q45-35 90 0t90 0t90 0" fill="none" stroke="url(#sea)" stroke-width="3" opacity=".85"/>
+        <circle cx="770" cy="82" r="5" fill="#d8fff9"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
+        <text x="34" y="45" fill="#79eadd" font-family="monospace" font-size="12" letter-spacing="3">01 / OCEAN · ORBIT</text>
+        <text x="34" y="103" fill="#f1f2ff" font-family="sans-serif" font-size="34" font-weight="700">Nautica Vera</text>
+        <text x="34" y="138" fill="#b7bdd0" font-family="sans-serif" font-size="16">Satellite oil-spill detection + AIS attribution</text>
+        <text x="34" y="190" fill="#80dcd8" font-family="monospace" font-size="12">SENTINEL-1  /  SAR  /  VESSEL TRACKS</text>
+        <rect x="0" y="0" width="816" height="236" rx="18" fill="none" stroke="#d4fff8" stroke-opacity=".4"><animate attributeName="stroke-opacity" values=".15;.55;.15" dur="5s" repeatCount="indefinite"/></rect>
+      </g>
+      <g transform="translate(1092 72)">
+        <rect width="816" height="236" rx="18" fill="#17111c" stroke="#ff88c7" stroke-opacity=".58"/>
+        <circle cx="700" cy="117" r="70" fill="url(#rose)" opacity=".28"/>
+        <circle cx="700" cy="117" r="49" fill="none" stroke="#ffd6f1" stroke-opacity=".8" stroke-width="2"/><circle cx="700" cy="117" r="31" fill="none" stroke="#ff9dd0" stroke-opacity=".75"/><circle cx="700" cy="117" r="13" fill="#ffc6e7" opacity=".75"/>
+        <path d="M620 105h160M640 82l120 70M640 151l120-70" stroke="#ffe7f5" stroke-opacity=".34"/>
+        <text x="34" y="45" fill="#ff9acb" font-family="monospace" font-size="12" letter-spacing="3">02 / MEDICAL · VISION</text>
+        <text x="34" y="103" fill="#fff0f7" font-family="sans-serif" font-size="32" font-weight="700">Multi-Model Cancer Identifier</text>
+        <text x="34" y="138" fill="#cdbbc9" font-family="sans-serif" font-size="16">Compact 3D learning across volumetric CT</text>
+        <text x="34" y="190" fill="#f4a5cf" font-family="monospace" font-size="12">3D CNN  /  PATIENT-LEVEL VALIDATION  /  GRAD-CAM</text>
+      </g>
+      <g transform="translate(2092 72)">
+        <rect width="816" height="236" rx="18" fill="#151321" stroke="#b8a0ff" stroke-opacity=".6"/>
+        <path d="M610 178q-54-78 0-132 54 54 0 132M665 178q-40-58 0-98 40 40 0 98M720 178q-28-40 0-68 28 28 0 68" fill="none" stroke="url(#rose)" stroke-width="5" opacity=".8"/>
+        <circle cx="610" cy="178" r="5" fill="#fff"/><circle cx="665" cy="178" r="5" fill="#fff"/><circle cx="720" cy="178" r="5" fill="#fff"/>
+        <text x="34" y="45" fill="#c2acff" font-family="monospace" font-size="12" letter-spacing="3">03 / MEDICAL · MULTIMODAL</text>
+        <text x="34" y="103" fill="#f3efff" font-family="sans-serif" font-size="32" font-weight="700">Diabetic Complication Detection</text>
+        <text x="34" y="138" fill="#c5bfd6" font-family="sans-serif" font-size="16">Clinical records meet retinal imaging</text>
+        <text x="34" y="190" fill="#c2acff" font-family="monospace" font-size="12">CFP  /  UWF  /  OCT  /  EXPLAINABLE MODELS</text>
+      </g>
+      <g transform="translate(3092 72)">
+        <rect width="816" height="236" rx="18" fill="#1a1712" stroke="#ffd18b" stroke-opacity=".6"/>
+        <path d="M590 175 676 61l100 114M615 175l64-84 74 84" fill="none" stroke="url(#gold)" stroke-width="3" opacity=".8"/><path d="M608 151h142M625 126h106M645 101h63" stroke="#ffdaaa" stroke-opacity=".58"/>
+        <circle cx="676" cy="61" r="5" fill="#fff4d5"/><circle cx="590" cy="175" r="4" fill="#ffc57b"/><circle cx="776" cy="175" r="4" fill="#ffc57b"/>
+        <text x="34" y="45" fill="#ffd18b" font-family="monospace" font-size="12" letter-spacing="3">04 / BIOMECHANICS · SIMULATION</text>
+        <text x="34" y="103" fill="#fff5e6" font-family="sans-serif" font-size="32" font-weight="700">Knee FEA Pipeline</text>
+        <text x="34" y="138" fill="#d0c4b5" font-family="sans-serif" font-size="16">From MRI geometry to mechanics prototype</text>
+        <text x="34" y="190" fill="#ffd18b" font-family="monospace" font-size="12">MRI  /  GMSH  /  DOLFINX  /  FINITE ELEMENTS</text>
+      </g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1000 0;-2000 0;-3000 0;0 0" dur="24s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(455 343)">
+      <circle cx="0" cy="0" r="3" fill="#74f7e5"/><circle cx="30" cy="0" r="3" fill="#ff8fc8"/><circle cx="60" cy="0" r="3" fill="#baa6ff"/><circle cx="90" cy="0" r="3" fill="#ffd18b"/>
+      <circle cx="0" cy="0" r="7" fill="none" stroke="#74f7e5" opacity=".4"><animate attributeName="r" values="4;9;4" dur="24s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="378" rx="24" fill="none" stroke="#d8ddff" stroke-opacity=".22"/>
+</svg>
+
