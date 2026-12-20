@@ -1,55 +1,62 @@
 <div align="center">
 
-<img src="assets/signal-field.svg" alt="Animated ASCII signal field" width="100%" />
+<img src="assets/signal-field.svg" alt="A shifting field of luminous ASCII glyphs" width="100%" />
 
 <br />
 
 # L U X X Y J R
 
-**Curious about hard problems. Here to make the signal matter.**
+### I build at the edge of data and the real world.
 
-*Machine learning / medical imaging / earth observation / computational science*
+**MEDICAL AI** &nbsp; · &nbsp; **EARTH OBSERVATION** &nbsp; · &nbsp; **SCIENTIFIC COMPUTING**
+
+<br />
+
+<a href="#selected-work">SELECTED WORK</a> &nbsp; ✳ &nbsp;
+<a href="https://github.com/LuxxyJr?tab=repositories">REPOSITORIES</a>
 
 </div>
 
----
+<br />
 
 <p align="center">
-  <img src="assets/project-orbit.svg" alt="Animated carousel highlighting four projects: satellite oil-spill detection, 3D cancer imaging, multimodal diabetic complication detection, and knee biomechanics simulation" width="100%" />
+  <img src="assets/project-gallery.svg" alt="A four-panel illustrated gallery: satellite radar over ocean, 3D CT imaging, retinal vessel analysis, and a knee finite element mesh" width="100%" />
 </p>
 
-## ✳︎ Four ways into the unknown
+## Selected work
 
-### 01 · OCEAN / ORBIT — [Nautica Vera](https://github.com/LuxxyJr/Oil-Spill-Tech)
-**Reading the ocean through radar.** Sentinel-1 SAR, physics-informed drift modeling, and AIS trajectories combine to surface likely oil-spill sources and create auditable investigative dossiers.
-
+**01 / OCEAN OBSERVATION**  
+### [Nautica Vera — Satellite Oil-Spill Detection & AIS Attribution](https://github.com/LuxxyJr/Oil-Spill-Tech)
+Sentinel-1 radar, physics-informed drift modeling, and vessel trajectories brought together to surface likely spill sources and create auditable investigative dossiers.  
 `Sentinel-1` · `SAR` · `AIS` · `FastAPI` · `React`
 
-### 02 · MEDICAL / VISION — [Multi-Model Cancer Identifier](https://github.com/LuxxyJr/Cancer-Detection-using-Deep-Learning)
-**Learning from volume, not snapshots.** Compares compact 3D CNNs for cancer detection from volumetric CT, with patient-level validation and Grad-CAM interpretability.
-
+**02 / MEDICAL VISION**  
+### [Multi-Model Unified Organ Cancer Identifier](https://github.com/LuxxyJr/Cancer-Detection-using-Deep-Learning)
+Compact 3D CNNs evaluated on volumetric CT with patient-level validation and Grad-CAM interpretability.  
 `3D CNN` · `CT` · `PyTorch` · `Grad-CAM`
 
-### 03 · MEDICAL / MULTIMODAL — [Diabetic Complication Detection](https://github.com/LuxxyJr/Diabetic-Complication-Detection-from-Clinical-Records-and-Multimodal-Retinal-Images)
-**Different signals, one clinical question.** Pairs clinical records with CFP, UWF, and OCT imaging to investigate diabetic complications using complementary prediction pipelines and explainability.
+**03 / MULTIMODAL HEALTH**  
+### [Diabetic Complication Detection](https://github.com/LuxxyJr/Diabetic-Complication-Detection-from-Clinical-Records-and-Multimodal-Retinal-Images)
+Clinical records paired with CFP, UWF, and OCT imaging across complementary prediction pipelines, with model explainability.  
+`Clinical data` · `CFP` · `UWF` · `OCT`
 
-`Clinical ML` · `CFP` · `UWF` · `OCT`
-
-### 04 · BIOMECHANICS / SIMULATION — [Knee FEA Pipeline](https://github.com/LuxxyJr/FEA-Pipeline-for-osteoarthritic-knee-biomechanics)
-**Anatomy becomes a model.** A reproducible path from MRI preparation and bone segmentation through registration and mesh generation to a preliminary linear-elastic analysis.
-
+**04 / BIOMECHANICS**  
+### [Knee FEA Pipeline](https://github.com/LuxxyJr/FEA-Pipeline-for-osteoarthritic-knee-biomechanics)
+A reproducible workflow from MRI preparation and bone segmentation through registration, mesh generation, and preliminary linear-elastic analysis.  
 `MRI` · `3D Slicer` · `Gmsh` · `DOLFINx`
 
 ---
 
 <div align="center">
 
-### / THE THREAD
+### THE THREAD
 
-**Observe carefully → model thoughtfully → build something useful**
+**Observe carefully. Model thoughtfully. Make it useful.**
 
-I’m drawn to work where computation meets real-world complexity: health, the environment, and the systems we use to understand both.
+I’m interested in building computational tools that help people reason about complex systems—from health to the environment.
 
-<sub>Python · PyTorch · scikit-learn · OpenCV · XGBoost · NumPy · pandas · Gmsh · DOLFINx</sub>
+<br />
+
+<sub>PYTHON &nbsp; / &nbsp; PYTORCH &nbsp; / &nbsp; SCIKIT-LEARN &nbsp; / &nbsp; OPENCV &nbsp; / &nbsp; XGBOOST &nbsp; / &nbsp; NUMPY &nbsp; / &nbsp; GMSH &nbsp; / &nbsp; DOLFINX</sub>
 
 </div>
