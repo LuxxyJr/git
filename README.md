@@ -6,98 +6,50 @@
 
 # L U X X Y J R
 
-**I turn messy, high-stakes data into systems people can act on.**
+**Curious about hard problems. Here to make the signal matter.**
 
-*Medical AI · Earth observation · Scientific computing*
-
-[Explore the work](#the-work) &nbsp; ◇ &nbsp; [Oil spill demo](https://luxxyjr.github.io/Oil-Spill-Tech/) &nbsp; ◇ &nbsp; [GitHub](https://github.com/LuxxyJr)
+*Machine learning / medical imaging / earth observation / computational science*
 
 </div>
 
 ---
 
-### / FIELD NOTES
+<p align="center">
+  <img src="assets/project-orbit.svg" alt="Animated carousel highlighting four projects: satellite oil-spill detection, 3D cancer imaging, multimodal diabetic complication detection, and knee biomechanics simulation" width="100%" />
+</p>
 
-I’m drawn to problems where the data is difficult, the stakes are real, and a model alone is not the whole answer.
+## ✳︎ Four ways into the unknown
 
-That has taken me from volumetric CT and retinal scans to satellite radar, vessel tracks, and MRI-derived biomechanics. Across each project, the thread is the same: build a pipeline that makes complex evidence easier to understand and use.
+### 01 · OCEAN / ORBIT — [Nautica Vera](https://github.com/LuxxyJr/Oil-Spill-Tech)
+**Reading the ocean through radar.** Sentinel-1 SAR, physics-informed drift modeling, and AIS trajectories combine to surface likely oil-spill sources and create auditable investigative dossiers.
 
----
+~Sentinel-1~ · ~SAR~ · ~AIS~ · ~FastAPI~ · ~React~
 
-## / THE WORK
+### 02 · MEDICAL / VISION — [Multi-Model Cancer Identifier](https://github.com/LuxxyJr/Cancer-Detection-using-Deep-Learning)
+**Learning from volume, not snapshots.** Compares compact 3D CNNs for cancer detection from volumetric CT, with patient-level validation and Grad-CAM interpretability.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+~3D CNN~ · ~CT~ · ~PyTorch~ · ~Grad-CAM~
 
-### 01 — OCEAN / ORBIT
-## [Nautica Vera](https://github.com/LuxxyJr/Oil-Spill-Tech)
+### 03 · MEDICAL / MULTIMODAL — [Diabetic Complication Detection](https://github.com/LuxxyJr/Diabetic-Complication-Detection-from-Clinical-Records-and-Multimodal-Retinal-Images)
+**Different signals, one clinical question.** Pairs clinical records with CFP, UWF, and OCT imaging to investigate diabetic complications using complementary prediction pipelines and explainability.
 
-**Satellite oil-spill detection + AIS attribution**
+~Clinical ML~ · ~CFP~ · ~UWF~ · ~OCT~
 
-Sentinel-1 SAR, physics-informed drift modeling, and vessel trajectories come together to surface likely spill sources and produce auditable investigative dossiers.
+### 04 · BIOMECHANICS / SIMULATION — [Knee FEA Pipeline](https://github.com/LuxxyJr/FEA-Pipeline-for-osteoarthritic-knee-biomechanics)
+**Anatomy becomes a model.** A reproducible path from MRI preparation and bone segmentation through registration and mesh generation to a preliminary linear-elastic analysis.
 
-[↗ Live demo](https://luxxyjr.github.io/Oil-Spill-Tech/) · [↗ Watch demo](https://youtu.be/zPAj-48SX18)
-
-`SENTINEL-1` `SAR` `AIS` `FASTAPI` `REACT`
-
-</td>
-<td width="50%" valign="top">
-
-### 02 — MEDICAL / VISION
-## [Multi-Model Cancer Identifier](https://github.com/LuxxyJr/Cancer-Detection-using-Deep-Learning)
-
-**3D learning on volumetric CT**
-
-A comparison of compact 3D CNNs for organ cancer detection, with patient-level validation and Grad-CAM views to make model attention inspectable.
-
-`3D CNN` `CT` `PYTORCH` `GRAD-CAM`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 — MEDICAL / MULTIMODAL
-## [Diabetic Complication Detection](https://github.com/LuxxyJr/Diabetic-Complication-Detection-from-Clinical-Records-and-Multimodal-Retinal-Images)
-
-**Clinical records meet retinal imaging**
-
-Complementary pipelines use tabular clinical features and CFP, UWF, and OCT imaging to investigate diabetic complications, with explainability and patient-aware validation.
-
-`MULTIMODAL` `XGBOOST` `OCT` `EXPLAINABLE AI`
-
-</td>
-<td width="50%" valign="top">
-
-### 04 — BIOMECHANICS / SIMULATION
-## [Knee FEA Pipeline](https://github.com/LuxxyJr/FEA-Pipeline-for-osteoarthritic-knee-biomechanics)
-
-**From MRI geometry to a mechanics prototype**
-
-A reproducible workflow for image preparation, bone segmentation, registration, mesh generation, and preliminary linear-elastic analysis.
-
-`MRI` `GMSH` `DOLFINX` `FINITE ELEMENTS`
-
-</td>
-</tr>
-</table>
-
----
-
-## / TOOLKIT
-
-| **Learning & data** | **Imaging & science** | **Build & ship** |
-|:--|:--|:--|
-| Python · PyTorch · scikit-learn | OpenCV · 3D Slicer · NumPy | Git · React · TypeScript |
-| XGBoost · pandas | Gmsh · DOLFINx | FastAPI |
+~MRI~ · ~3D Slicer~ · ~Gmsh~ · ~DOLFINx~
 
 ---
 
 <div align="center">
 
-**Curiosity is the starting point. Useful systems are the goal.**
+### / THE THREAD
 
-<sub>Exploring the space between machine learning, science, and real-world decisions.</sub>
+**Observe carefully → model thoughtfully → build something useful**
+
+I’m drawn to work where computation meets real-world complexity: health, the environment, and the systems we use to understand both.
+
+<sub>Python · PyTorch · scikit-learn · OpenCV · XGBoost · NumPy · pandas · Gmsh · DOLFINx</sub>
 
 </div>
