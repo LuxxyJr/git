@@ -34,8 +34,9 @@
  </g>
  <!-- knee -->
  <g transform="translate(511 316)"><rect width="455" height="202" rx="16" fill="#1b1712" stroke="#ffd18b" stroke-opacity=".52"/>
-  <path d="M351 35q-21 34-18 61l-22 21q-11 11 2 21l29-9q18 16 31 8l19-19q11-11 5-26l-12-25q-9-20-4-32M339 127q9 23 4 41m38-39q-1 22 10 38" fill="none" stroke="url(#c4)" stroke-width="3"/>
-  <path d="M321 118l59-5m-41 16 39-4m-36 15 33-4m-28 15 24-3" stroke="#ffe4aa" stroke-opacity=".55"/>
+  <path d="M313 66l47-28 53 29v62l-53 30-47-28zM313 66l47 31 53-30M360 97v62M313 101l47 29 53-30M330 56v69m18-80v92m24-83v89m21-79v63M313 83l100 57m-100-26 100 58" fill="none" stroke="url(#c4)" stroke-width="2" opacity=".88"/>
+  <path d="M313 66l47 31 53-30M313 101l47 29 53-30M360 97v62" fill="none" stroke="#fff1c9" stroke-width="3" opacity=".65"/>
+  <path d="M360 28v-13m-5 5 5-5 5 5M414 124l12 7m-7-1 7 1-1-7" fill="none" stroke="#ffe3a0" stroke-width="2"/>
   <text x="22" y="30" font-family="monospace" font-size="10" letter-spacing="2" fill="#ffd18b">04 / BIOMECHANICS</text><text x="22" y="75" font-family="sans-serif" font-weight="700" font-size="25" fill="#fff8ed">Knee FEA Pipeline</text><text x="22" y="100" font-family="sans-serif" font-size="13" fill="#d3c5b5">From MRI geometry to simulation</text><text x="22" y="169" font-family="monospace" font-size="10" fill="#e8bd7b">MRI · GMSH · DOLFINX</text>
  </g>
  <path d="M0 534q250-70 500 0t500 0" fill="none" stroke="#8e86c9" stroke-opacity=".25"/><path d="M-40 540q250-70 500 0t500 0" fill="none" stroke="#8e86c9" stroke-opacity=".22"><animateTransform attributeName="transform" type="translate" values="0 0;40 0;0 0" dur="9s" repeatCount="indefinite"/></path>
